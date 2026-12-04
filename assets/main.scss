@@ -1,0 +1,22 @@
+---
+---
+
+$brand-color: #3a9e8f;
+$content-width: 900px;
+
+@import "minima";
+
+/* solid teal bar across the top */
+.site-header {
+  background-color: $brand-color;
+  border-top: none;
+  border-bottom: none;
+}
+.site-title, .site-title:visited {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* section headings in teal */
+.page-content h2 { color: $brand-color; }
+.page-content h3 { color: #2f7f73; }
